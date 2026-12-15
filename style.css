@@ -516,6 +516,16 @@ blockquote{
     font-size: 12.5px;
 }
 
+.transition_note{
+    font-size: 12px;
+    color: var(--accent);
+    background: var(--accent_soft);
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
 .timeline_content li{
     font-size: 13.5px;
     color: var(--ink);
